@@ -1,0 +1,21 @@
+# React
+node_modules/
+build/
+
+# Spring Boot
+target/
+*.log
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# H2 DB files
+*.mv.db
+*.trace.db

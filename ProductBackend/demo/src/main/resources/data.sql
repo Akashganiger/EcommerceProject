@@ -1,0 +1,9 @@
+--INSERT INTO product
+--(id, name, description, brand, price, release_date, product_available, stock_quantity, category)
+--VALUES
+--(1,'iPhone 15','Latest Apple smartphone with A16 chip','Apple',79999.99,'2023-09-22',TRUE,50,'Mobile'),
+--(2,'Galaxy S23','Flagship Samsung smartphone with powerful performance','Samsung',74999.50,'2023-02-17',TRUE,35,'Mobile'),
+--(3,'Realme Narzo 60','Budget smartphone with long battery life','Realme',17999.00,'2023-07-15',TRUE,120,'Mobile'),
+--(4,'OnePlus 11','Premium smartphone with Snapdragon processor','OnePlus',61999.00,'2023-01-10',TRUE,40,'Mobile'),
+--(5,'Google Pixel 8','Google smartphone with AI camera','Google',75999.00,'2023-10-12',TRUE,30,'Mobile'),
+--(6,'Redmi Note 13','Affordable smartphone with high refresh display','Xiaomi',19999.00,'2024-01-05',TRUE,80,'Mobile');
